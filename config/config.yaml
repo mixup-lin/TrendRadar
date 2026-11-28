@@ -99,7 +99,27 @@ platforms:
     - id: "zhihu"
       name: "知乎"
       expected_domain: "zhihu.com"
-
+    - id: "github"
+      name: "GitHub"
+      expected_domain: "github.com"
+    - id: "hackernews"
+      name: "hackernews"
+      expected_domain: "hackernews.com"
+    - id: "juejin"
+      name: "掘金"
+      expected_domain: "juejin.com"
+    - id: "v2ex"
+      name: "v2ex"
+      expected_domain: "v2ex.com"
+    - id: "ithome"
+      name: "IT之家"
+      expected_domain: "ithome.com"
+    - id: "aihot"
+      name: "AIHOT"
+      expected_domain: "aihot.com"
+    - id: "freebuf"
+      name: "freebuf"
+      expected_domain: "freebuf.com"
 
 
 # ===============================================================
